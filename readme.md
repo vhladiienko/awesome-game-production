@@ -131,6 +131,7 @@ As a producer, you might need a few tools to help you deliver the damn thing. So
 - [VG Insights](https://vginsights.com/) - One of the better analytics tools and sources of estimated sales data. They also have some unique tools other similar services don't, e.g. revenue calculator, unit sales estimator and some others.
 - [Steam Wishlists To Sales Calculator](https://impress.games/steam-wishlists-sales-calculator) - Simple tool to help you ballpark sales numbers based on the wishlists count on Steam. It is not as accurate, as some other tools are, but is the simplest one.
 - [LTV and ROAS Payback Calculator](https://rnroebooks.com/numbers/ltv-roas-calculator/) - Free browser calculator for free-to-play mobile games. Enter D1/D7/D30 retention, revenue per active day and cost per install to see lifetime value, ROAS and the day an install pays for itself. No signup.
+- [MetaBuff](https://metabuff.dev/) - Free browser logbook for the weeks around a Steam launch. Open the wishlist or sales CSV from Steamworks to see your game's usual week, which weeks stand out from it, and what the team did in those weeks. When the data cannot tell, it says so. No signup, and the file is not uploaded.
 - [GameDiscoverCo Plus](https://plus.gamediscover.co/) - (requires paid subscription to <a name="gamediscoverco" href="#gamediscoverco">GameDiscoverCo Newsletter</a>) GameDiscoverCo's data backend providing analytics on games' "hype", discoverability and more. Additionally, you get access to a number of e-books on game discovery and budgeting.
 
 ### Templates
